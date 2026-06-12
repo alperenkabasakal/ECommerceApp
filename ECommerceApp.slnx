@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ECommerceApp/ECommerceApp.csproj" />
+  <Project Path="Tests/Tests.csproj" Id="bbe30aac-7eec-4c17-9337-a84d3b2d7fb1" />
+</Solution>
